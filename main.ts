@@ -2,7 +2,8 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 // Why it lands: a real changelog shape (version, Fixed, Known issue) about
 // the most universal minor life bug — the chair that quietly became a
-// wardrobe — with the punchline last: the floor got promoted.
+// wardrobe — with the punchline last: the floor got promoted. Flat, factual
+// and unflattering, exactly how a release note should read.
 const line =
   "v2.4.1 — Fixed: the chair no longer stores clean laundry. Known issue: the floor has been promoted to primary wardrobe, effective immediately.";
 
